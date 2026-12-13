@@ -1,0 +1,543 @@
+{
+    "navbarLinks": [
+        {
+            "path": "/contact",
+            "text": "Contact"
+        },
+        {
+            "path": "/charList",
+            "text": "Character list"
+        },
+        {
+            "path": "/sources",
+            "text": "Sources"
+        }
+    ],
+    "footerTexts": [
+        {
+            "path": "/home",
+            "text": "The current page you are on roughly explains what the Touhou Project is."
+        },
+        {
+            "path": "/contact",
+            "text": "The current page you are on contains contact information and a form to fill out."
+        },
+        {
+            "path": "/thankYou",
+            "text": "The current page you are on contains a \"thank you\" for signing up a newsletter."
+        },
+        {
+            "path": "/charList",
+            "text": "The current page you are on contains a list of every character to appear in Touhou."
+        },
+        {
+            "path": "/sources",
+            "text": "The current page you are on contains a list of sources used in the making of this website."
+        }
+    ],
+    "paragraphs": [
+        {
+            "heading": "What is Touhou?",
+            "text": "The Touhou Project is a series of shoot 'em up video games published by Team Shanghai Alice. Its sole member, Jun'ya \"ZUN\" Ōta, has been continuously making games for it since 1996. Unlike in traditional bullet hell games, which prioritize gameplay, Touhou focuses on the aesthetic side. The bullets (called danmaku) are arranged in complex, colorful patterns which are both beautiful and deadly.<br>The story of Touhou is set in Gensokyo, a wonderland cut off from the outside world. Here, <i>Yokai</i>, Japan's mythological creatures, live alongside humans in harmony. Every once in a while, an \"<em>incident</em>\" occurs in Gensokyo. Incidents are unusual events which affect all of Gensokyo in a drastic way. It's up to the player to guide the protagonists (usually Reimu Hakurei and Marisa Kirisame) to resolve these incidents and return peace to Gensokyo.",
+            "img": "1",
+            "reverse": false,
+            "paragraphCols": "8",
+            "imgCols": "4"
+        },
+        {
+            "heading": "The PC-98 era",
+            "text": "The first five Touhou games (from Highly Responsive to Prayers to Mystic Square) were made for the NEC PC-9801 computers by ZUN under the name ZUN Soft, with help from Amusement Makers, a small group of students at the university ZUN attended. Being the earliest entries in the series, they are more simplistic and are missing a lot of features compared to the modern games.<br>The story isn't as developed as in the Windows era, a text file bundled with Highly Responsive to Prayers states that it isn't even canon to the other PC-98 games.<br>What little story the other four games had was rendered null when the series made the jump to Windows.",
+            "img": 2,
+            "reverse": true,
+            "paragraphCols": "8",
+            "imgCols": "4"
+        },
+        {
+            "heading": "The Windows era",
+            "text": "After going on a four-year break, ZUN released the first Windows game, Emobiment of Scarlet Devil, in 2002. This represented a drastic increase in quality for the series. Since he was no longer bound to 16-bit graphics and slower computers, ZUN could make the patterns more complex and colorful than ever.<br>One of the most important additions the Windows era brought was the introduction of <em>Spell Cards</em>, named patterns accompanied by a background change. These easily bacame one of the most iconic aspects of Touhou, being the pinnacle of bullet hell design and showing off the character's fighting style.<br>The switch to Windows also acted as a reboot for the series. The story was rebuilt from the ground up, intorducing completely new characters, locations, concepts, and more. And while some things from the PC-98 games returned, they were drastically changed.",
+            "img": 3,
+            "reverse": false,
+            "paragraphCols": "8",
+            "imgCols": "4"
+        },
+        {
+            "heading": "Spinoff games",
+            "text": "Despite being primarily a bullet hell series, Touhou is no stranger to spinoffs. While the mainline games are numbered with whole numbers, spinoff games are numbered with a fracional one. For example, <i>Hopeless Masquerade</i> is Touhou 13.5.<br>The most famous spinoffs are the fighting games, developed by Twilight Frontier. These deviate slightly from traditional fighters, as the characters can still shoot bullets at each other, although they are weaker.<br>Another subgenre worth mentioning are the camera games, where the main objective is clearing danmaku by taking photos of the attacks.",
+            "img": 4,
+            "reverse": true,
+            "paragraphCols": "7",
+            "imgCols": "5"
+        },
+        {
+            "heading": "Other media",
+            "text": "In addition to the games, ZUN has also created music CDs and print works.<br>The most noteworthy collection of music CDs is <i>ZUN's Music Collection</i>, which tells the story of Maribel Hearn and Renko Usami, two university students from the near future. It contains original tracks along side music taken from the games.Another collection of music CDs is <i>Akyuu's Untouched Score</i>, whose five volumes contain slightly enhanced soundtracks from the PC-98 games and some unused tracks.<br>Touhou has also recieved a large number of print works, such as art books, comics, and magazines. These usually tell self-contained stories which are rarely mentioned in the games, or are supplemental material for fans to enjoy.",
+            "img": 5,
+            "reverse": false,
+            "paragraphCols": "8",
+            "imgCols": "4"
+        }
+    ],
+    "media": [
+        {
+            "type": "Games",
+            "id": "home-carousel-games",
+            "class": "carousel carousel-dark slide",
+            "ordered": true,
+            "items": [
+                {
+                    "order": "Touhou 1",
+                    "name": "東方靈異伝 ~ Highly Responsive to Prayers",
+                    "img": "HRtP"
+                },
+                {
+                    "order": "Touhou 2",
+                    "name": "東方封魔録 ~ Story of Eastern Wonderland",
+                    "img": "SoEW"
+                },
+                {
+                    "order": "Touhou 3",
+                    "name": "東方夢時空 ~ Phantasmagoria of Dim.Dream",
+                    "img": "PoDD"
+                },
+                {
+                    "order": "Touhou 4",
+                    "name": "東方幻想郷 ~ Lotus Land Story",
+                    "img": "LLS"
+                },
+                {
+                    "order": "Touhou 5",
+                    "name": "東方怪綺談 ~ Mystic Square",
+                    "img": "MS"
+                },
+                {
+                    "order": "Touhou 6",
+                    "name": "東方紅魔郷 ~ Embodiment of Scarlet Devil",
+                    "img": "EoSD"
+                },
+                {
+                    "order": "Touhou 7",
+                    "name": "東方妖々夢 ~ Perfect Cherry Blossom",
+                    "img": "PCB"
+                },
+                {
+                    "order": "Touhou 7.5",
+                    "name": "東方萃夢想 ~ Immaterial and Missing Power",
+                    "img": "IaMP"
+                },
+                {
+                    "order": "Touhou 8",
+                    "name": "東方永夜抄 ~ Imperishable Night",
+                    "img": "IN"
+                },
+                {
+                    "order": "Touhou 9",
+                    "name": "東方花映塚 ~ Phantasmagoria of Flower View",
+                    "img": "PoFV"
+                },
+                {
+                    "order": "Touhou 9.5",
+                    "name": "東方文花帖 ~ Shoot the Bullet",
+                    "img": "StB"
+                },
+                {
+                    "order": "Touhou 10",
+                    "name": "東方風神録 ~ Mountain of Faith",
+                    "img": "MoF"
+                },
+                {
+                    "order": "Touhou 10.5",
+                    "name": "東方緋想天 ~ Scarlet Weather Rhapsody",
+                    "img": "SWR"
+                },
+                {
+                    "order": "Touhou 11",
+                    "name": "東方地霊殿 ~ Subterranean Animism",
+                    "img": "SA"
+                },
+                {
+                    "order": "Touhou 12",
+                    "name": "東方星蓮船 ~ Undefined Fantastic Object",
+                    "img": "UFO"
+                },
+                {
+                    "order": "Touhou 12.3",
+                    "name": "Touhou Hisoutensoku",
+                    "img": "Hisoutensoku"
+                },
+                {
+                    "order": "Touhou 12.5",
+                    "name": "Double Spoiler ~ 東方文花帖",
+                    "img": "DS"
+                },
+                {
+                    "order": "Touhou 12.8",
+                    "name": "東方三月精 ~ Great Fairy Wars",
+                    "img": "GFW"
+                },
+                {
+                    "order": "Touhou 13",
+                    "name": "東方神霊廟 ~ Ten Desires",
+                    "img": "TD"
+                },
+                {
+                    "order": "Touhou 13.5",
+                    "name": "東方心綺楼 ~ Hopeless Masquerade",
+                    "img": "HM"
+                },
+                {
+                    "order": "Touhou 14",
+                    "name": "東方輝針城 ~ Double Dealing Character",
+                    "img": "DDC"
+                },
+                {
+                    "order": "Touhou 14.3",
+                    "name": "弾幕アマノジャク ~ Impossible Spell Card",
+                    "img": "ISC"
+                },
+                {
+                    "order": "Touhou 14.5",
+                    "name": "東方深秘録 ~ Urban Legend in Limbo",
+                    "img": "ULiL"
+                },
+                {
+                    "order": "Touhou 15",
+                    "name": "東方紺珠伝 ~ Legacy of Lunatic Kingdom",
+                    "img": "LoLK"
+                },
+                {
+                    "order": "Touhou 15.5",
+                    "name": "東方憑依華 ~ Antinomy of Common Flowers",
+                    "img": "AoCF"
+                },
+                {
+                    "order": "Touhou 16",
+                    "name": "東方天空璋 ~ Hidden Star in Four Seasons",
+                    "img": "HSiFS"
+                },
+                {
+                    "order": "Touhou 16.5",
+                    "name": "秘封ナイトメアダイアリー ~ Violet Detector",
+                    "img": "VD"
+                },
+                {
+                    "order": "Touhou 17",
+                    "name": "東方鬼形獣 ~ Wily Beast and Weakest Creature",
+                    "img": "WBaWC"
+                },
+                {
+                    "order": "Touhou 17.5",
+                    "name": "東方剛欲異聞 ~ Sunken Fossil World",
+                    "img": "SFW"
+                },
+                {
+                    "order": "Touhou 18",
+                    "name": "東方虹龍洞 ~ Unconnected Marketeers",
+                    "img": "UM"
+                },
+                {
+                    "order": "Touhou 18.5",
+                    "name": "バレットフィリア達の闇市場 ~ 100th Black Market",
+                    "img": "100BM"
+                },
+                {
+                    "order": "Touhou 19",
+                    "name": "東方獣王園 ~ Unfinished Dream of All Living Ghost",
+                    "img": "UDoALG"
+                },
+                {
+                    "order": "Touhou 20",
+                    "name": "東方錦上京 ~ Fossilized Wonders",
+                    "img": "FW"
+                }
+            ]
+        },
+        {
+            "type": "Music CDs",
+            "id": "home-carousel-music",
+            "class": "carousel slide",
+            "ordered": false,
+            "items": [
+                {
+                    "name": "蓬莱人形 ~ Dolls in Pseudo Paradise",
+                    "img": "DiPP"
+                },
+                {
+                    "name": "蓮台野夜行 ~ Ghostly Field Club",
+                    "img": "GFC"
+                },
+                {
+                    "name": "夢違科学世紀 ~ Changeability of Strange Dream",
+                    "img": "CoSD"
+                },
+                {
+                    "name": "卯酉東海道 ~ Retrospective 53 minutes",
+                    "img": "R53M"
+                },
+                {
+                    "name": "大空魔術 ~ Magical Astronomy",
+                    "img": "MA"
+                },
+                {
+                    "name": "Unknown Flower, Mesmerizing Journey",
+                    "img": "UFMJ"
+                },
+                {
+                    "name": "鳥船遺跡 ~ Trojan Green Asteroid",
+                    "img": "TGA"
+                },
+                {
+                    "name": "伊弉諾物質 ~ Neo-traditionalism of Japan",
+                    "img": "NtoJ"
+                },
+                {
+                    "name": "燕石博物誌 ~ Dr. Latency's Freak Report",
+                    "img": "DLFR"
+                },
+                {
+                    "name": "旧約酒場 ~ Dateless Bar \"Old Adam\"",
+                    "img": "DBOA"
+                },
+                {
+                    "name": "Rainbow-Colored Septentrion",
+                    "img": "RCS"
+                },
+                {
+                    "name": "七夕坂夢幻能 ~ Taboo Japan Disentanglement",
+                    "img": "TJD"
+                },
+                {
+                    "name": "霊長新益京 ~ Artificial Utopia in Ruins",
+                    "img": "AUiR"
+                },
+                {
+                    "name": "幺樂団の歴史1 ~ Akyuu's Untouched Score vol.1",
+                    "img": "AUS1"
+                },
+                {
+                    "name": "幺樂団の歴史1 ~ Akyuu's Untouched Score vol.2",
+                    "img": "AUS2"
+                },
+                {
+                    "name": "幺樂団の歴史1 ~ Akyuu's Untouched Score vol.3",
+                    "img": "AUS3"
+                },
+                {
+                    "name": "幺樂団の歴史1 ~ Akyuu's Untouched Score vol.4",
+                    "img": "AUS4"
+                },
+                {
+                    "name": "幺樂団の歴史1 ~ Akyuu's Untouched Score vol.5",
+                    "img": "AUS5"
+                }
+            ]
+        },
+        {
+            "type": "Literature",
+            "id": "home-carousel-literature",
+            "class": "carousel carousel-dark slide",
+            "ordered": false,
+            "items": [
+                {
+                    "name": "東方儚月抄 ~ Silent Sinner in Blue",
+                    "img": "SSiB"
+                },
+                {
+                    "name": "東方儚月抄 ~ Cage in Lunatic Runagate",
+                    "img": "CiLR"
+                },
+                {
+                    "name": "東方儚月抄 ~ Inaba of the Moon and Inaba of the Earth",
+                    "img": "IotMaIotE"
+                },
+                {
+                    "name": "東方文花帖 ~ Bohemian Archive in Japanese Red",
+                    "img": "BAiJR"
+                },
+                {
+                    "name": "東方文花帖 ~ Alternative Facts in Easter Utopia",
+                    "img": "AFiEU"
+                },
+                {
+                    "name": "Foul Detective Satori",
+                    "img": "FDS"
+                },
+                {
+                    "name": "東方幻存神籤 ~ Whispered Oracle of Hakurei Shrine",
+                    "img": "WOoHS"
+                },
+                {
+                    "name": "東方求聞史紀 ~ Perfect Memento in Strict Sense",
+                    "img": "PMiSS"
+                },
+                {
+                    "name": "東方求聞史紀 ~ Symposium of Post-mysticism",
+                    "img": "SoPm"
+                },
+                {
+                    "name": "東方茨歌仙 ~ Wild and Horned Hermit",
+                    "img": "WaHH"
+                },
+                {
+                    "name": "東方香霖堂 ~ Curiosities of Lotus Asia",
+                    "img": "CoLA"
+                },
+                {
+                    "name": "東方三月精 ~ Eastern and Little Nature Deity",
+                    "img": "EaLND"
+                },
+                {
+                    "name": "東方三月精 ~ Strange and Bright Nature Deity",
+                    "img": "SaBND"
+                },
+                {
+                    "name": "東方三月精 ~ Oriental Sacred Place",
+                    "img": "OSP"
+                },
+                {
+                    "name": "東方三月精 ~ Visionary Fairies in Shrine",
+                    "img": "VFiS"
+                },
+                {
+                    "name": "東方酔蝶華 ~ Lotus Eaters",
+                    "img": "LE"
+                },
+                {
+                    "name": "東方鈴奈庵 ~ Forbidden Scrollery",
+                    "img": "FS"
+                },
+                {
+                    "name": "The Grimoire of Marisa",
+                    "img": "TGoM"
+                },
+                {
+                    "name": "The Grimoire of Usami",
+                    "img": "TGoU"
+                },
+                {
+                    "name": "東方外來韋編 ~ Strange Creators of Outer World",
+                    "img": "SCoOW"
+                },
+                {
+                    "name": "Who's Who of Humans and Youkai - Dusk Edition",
+                    "img": "WWoHaYDE"
+                },
+                {
+                    "name": "Who's Who of Humans and Youkai - Everlasting Edition",
+                    "img": "WWoHaYEE"
+                }
+            ]
+        }
+    ],
+    "charListData": [
+        {
+            "name": "Video games",
+            "id": "games",
+            "media": [
+                {
+                    "id": "EoSD",
+                    "name": "Embodiment of Scarlet Devil",
+                    "chars": [
+                        {
+                            "name": "Reimu Hakurei",
+                            "title": "Miss Shrine Maiden of the Hakurei Shrine",
+                            "species": "Human",
+                            "ability": "Capable of floating",
+                            "img": "reimu"
+                        },
+                        {
+                            "name": "Marisa Kirisame",
+                            "title": "Oriental Western Magician",
+                            "species": "Human",
+                            "ability": "Using magic",
+                            "img": "marisa"
+                        },
+                        {
+                            "name": "Cirno",
+                            "title": "Ice Fairy of the Lake",
+                            "species": "Ice Fairy",
+                            "ability": "Manipulating cold",
+                            "img": "cirno"
+                        },
+                        {
+                            "name": "Sakuya Izayoi",
+                            "title": "Maid of the Scarlet Devil Mansion",
+                            "species": "Human",
+                            "ability": "Space-time manipulation",
+                            "img": "sakuya"
+                        },
+                        {
+                            "name": "Flandre Scarlet",
+                            "title": "Sister of the Devil",
+                            "species": "Vampire",
+                            "ability": "Destroying absolutely anything",
+                            "img": "flandre"
+                        }
+                    ]
+                },
+                {
+                    "id": "PCB",
+                    "name": "Perfect Cherry Blossom",
+                    "chars": [
+                        {
+                            "name": "Yuari Yakumo",
+                            "title": "Mastermind behind the Spiriting Away",
+                            "species": "Yokai",
+                            "ability": "Manipulation of boundaries",
+                            "img": "yukari"
+                        }
+                    ]
+                },
+                {
+                    "id": "IN",
+                    "name": "Imperishable Night",
+                    "chars": [
+                        {
+                            "name": "Kaguya Houraisan",
+                            "title": "The Sinner of Eternity and the Instantaneous",
+                            "species": "Lunarian",
+                            "ability": "Manipulation of eternity and the instantaneous",
+                            "img": "kaguya"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Music CDs",
+            "id": "music",
+            "media": [
+                {
+                    "id": "GFC",
+                    "name": "Ghostly Field Club",
+                    "chars": [
+                        {
+                            "name": "Maribel Hearn",
+                            "species": "Human",
+                            "ability": "Seeing boundaries",
+                            "img": "maribel"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Literature",
+            "id": "literature",
+            "media": [
+                {
+                    "id": "FDS",
+                    "name": "Foul Detective Satori",
+                    "chars": [
+                        {
+                            "name": "Mizuchi Miyadeguchi",
+                            "title": "Jailbreak King",
+                            "species": "Vengeful spirit",
+                            "ability": "Capable of possessing people",
+                            "img": "mizuchi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

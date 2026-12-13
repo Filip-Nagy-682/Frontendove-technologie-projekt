@@ -11,6 +11,18 @@ import router from './router'
 
 const app = createApp(App)
 
+import Footer from './components/Footer.vue'
+app.component('Footer', Footer)
+
+import MainContainer from './components/MainContainer.vue'
+app.component('MainContainer', MainContainer)
+
+import ContentContainer from './components/ContentContainer.vue'
+app.component('ContentContainer', ContentContainer)
+
+import SubpageBanner from './components/SubpageBanner.vue'
+app.component('SubpageBanner', SubpageBanner)
+
 app.use(createPinia())
 app.use(router)
 
