@@ -1,7 +1,7 @@
 <script setup lang="ts">
     import { ref } from 'vue';
     import { useRoute } from 'vue-router';
-    import data from '../assets/data.json';
+    import data from '../data.json';
     import { onRouteRendered } from 'vue-router/experimental';
 
     const route = useRoute();
@@ -40,7 +40,7 @@
             </div>
         </div>
 
-        <img src="../assets/img/logo.png" alt="Logo" class="header-image">
+        <img src="/assets/img/logo.png" alt="Logo" class="header-image">
     </header>
 
 

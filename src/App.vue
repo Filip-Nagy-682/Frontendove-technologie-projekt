@@ -14,7 +14,7 @@
 <style scoped>
 @font-face {
     font-family: "THBiolinum";
-    src: url("../src/assets/font/THBiolinum.ttf");
+    src: url("/assets/font/THBiolinum.ttf");
 }
 
 body

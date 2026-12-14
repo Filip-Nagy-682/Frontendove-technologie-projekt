@@ -1,5 +1,5 @@
 <script setup lang="ts">
-    import data from '../assets/data.json';
+    import data from '../data.json';
 
     import Paragraph from '@/components/home/Paragraph.vue';
     import MediaCarousel from '@/components/home/MediaCarousel.vue';

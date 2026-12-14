@@ -1,7 +1,7 @@
 <script setup lang="ts">
     import Accordion from '@/components/charlist/Accordion.vue';
 
-    import data from '@/assets/data.json'
+    import data from '../data.json';
 </script>
 
 <template>

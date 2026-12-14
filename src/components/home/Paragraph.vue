@@ -28,14 +28,14 @@
     <div class="row" v-bind="rowAttrs">
         <div class="col-lg-12" v-bind="imgAttrs"
             v-if="props.paragraph.reverse">
-            <img :src="'src/assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
+            <img :src="'assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
         </div>
         <div class="col-lg-12" v-bind="paragraphAttrs">
             <span v-html="props.paragraph.text" class="home-paragraph-text"></span>
         </div>
         <div class="col-lg-12" v-bind="imgAttrs"
             v-if="!props.paragraph.reverse">
-            <img :src="'src/assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
+            <img :src="'assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
         </div>
     </div>
     <hr>

@@ -34,7 +34,7 @@
 
         const animOffset = Math.floor(frame.value / 6) % 8;
 
-        reimu.value.src = "/src/assets/img/home/reimu/" + String(animOffset) + ".png";
+        reimu.value.src = "/assets/img/home/reimu/" + String(animOffset) + ".png";
 
         angle.value += RAD;
         frame.value++;
@@ -43,8 +43,8 @@
 
 <template>
     <div class="row justify-content-center align-content-start reimu-container">
-        <img src="../assets/img/home/reimu/0.png" alt="" class="reimu" id="reimu" ref="reimu">
-        <img src="../../assets/img/home/reimu/circle.png" alt="" class="reimu-circle" id="reimu-circle" ref="circle">
+        <img src="/assets/img/home/reimu/0.png" alt="" class="reimu" id="reimu" ref="reimu">
+        <img src="/assets/img/home/reimu/circle.png" alt="" class="reimu-circle" id="reimu-circle" ref="circle">
     </div>
 </template>
 

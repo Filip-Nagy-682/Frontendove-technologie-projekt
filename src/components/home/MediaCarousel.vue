@@ -15,7 +15,7 @@
                     class="carousel-item" :class="index === 0 ? 'active' : ''">
                     <h4 v-if="props.media.ordered">{{ item.order }}</h4>
                     <h3>{{ item.name }}</h3>
-                    <img :src='"src/assets/img/home/" + props.media.type + "/" + item.img + ".jpg"' alt="" class="home-carousel-image">
+                    <img :src='"assets/img/home/" + props.media.type + "/" + item.img + ".jpg"' alt="" class="home-carousel-image">
                 </div>
             </div>
             <button class="carousel-control-prev" type="button" :data-bs-target = '"#" + props.media.id' data-bs-slide="prev">
