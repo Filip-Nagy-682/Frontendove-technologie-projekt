@@ -3,11 +3,25 @@
 </script>
 
 <template>
-    <main>
+    <MainContainer>
+        <ContentContainer>
+            <div class="container-fluid thanks-containers">
+                <div class="container-fluid contact-banner">
+                    <h1>
+                        Thanks for signing up!
+                    </h1>
+                    <h2 class="thanks-subtitle">
+                        You'll be hearing from me soon!
+                    </h2>
+                </div>
+            </div>
+        </ContentContainer>
+    </MainContainer>
+    <!--main>
         <div class="container-fluid main-container thanks-containers">
-            <!--Main content-->
+            <!--Main content->
             <div class="container-fluid col-sm-12 col-lg-11 content-container thanks-containers">
-                <!--Banner-->
+                <!--Banner->
                 <div class="container-fluid contact-banner">
                     <h1>
                         Thanks for signing up!
@@ -18,7 +32,7 @@
                 </div>
             </div>
         </div>
-    </main>
+    </main-->
     <Footer />
 </template>
 
