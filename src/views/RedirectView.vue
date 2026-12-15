@@ -9,7 +9,3 @@
         router.push("/home");
     })
 </script>
-
-<template>
-
-</template>

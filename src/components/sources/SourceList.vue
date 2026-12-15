@@ -12,7 +12,6 @@
     <ul>
         <li v-for="item in items"
         v-html="item">
-
         </li>
     </ul>
     <hr>

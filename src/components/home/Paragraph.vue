@@ -25,15 +25,15 @@
     <h2 class="home-paragraph-heading">
         {{ props.paragraph.heading }}
     </h2>
-    <div class="row" v-bind="rowAttrs">
-        <div class="col-lg-12" v-bind="imgAttrs"
+    <div class="row" :="rowAttrs">
+        <div class="col-lg-12" :="imgAttrs"
             v-if="props.paragraph.reverse">
             <img :src="'assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
         </div>
-        <div class="col-lg-12" v-bind="paragraphAttrs">
+        <div class="col-lg-12" :="paragraphAttrs">
             <span v-html="props.paragraph.text" class="home-paragraph-text"></span>
         </div>
-        <div class="col-lg-12" v-bind="imgAttrs"
+        <div class="col-lg-12" :="imgAttrs"
             v-if="!props.paragraph.reverse">
             <img :src="'assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
         </div>

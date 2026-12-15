@@ -2,8 +2,13 @@
     import { ref, onMounted, onUnmounted } from 'vue';
     
     const circle = ref();
-    const reimu = ref();
     const interval = ref();
+    const reimu = ref();
+
+    const frame = ref(0);
+    const angle = ref(0);
+    const RAD: number = Math.PI / 180;
+    const MOD: number = 480 * RAD;
 
     onMounted(() =>
     {
@@ -11,19 +16,16 @@
     })
 
     onUnmounted(() =>
-        {
-            clearInterval(interval.value);
-        })
-
-    const frame = ref(0);
-    const angle = ref(0);
-    const RAD: number = Math.PI / 180;
-    const MOD: number = 480 * RAD;
-
+    {
+        clearInterval(interval.value);
+    })
+    
     function animateReimu()
     {
-        const angX = Math.sin(((angle.value / 2) % MOD) / (8 / 3)) * 50;
-        const angY = Math.sin(((angle.value / 2) % MOD) / (4 / 3)) * 50;
+        const tempAng = ((angle.value / 2) % MOD);
+        
+        const angX = Math.sin(tempAng / (8 / 3)) * 50;
+        const angY = Math.sin(tempAng / (4 / 3)) * 50;
         const angZ = frame.value;
 
         const tranX = "rotateX(" + String(angX) + "deg)";

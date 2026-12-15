@@ -1,9 +1,10 @@
 <script setup lang="ts">
+    import { onRouteRendered } from 'vue-router/experimental';
     import { ref } from 'vue';
     import { useRoute } from 'vue-router';
-    import data from '../data.json';
-    import { onRouteRendered } from 'vue-router/experimental';
     import { useStore } from '@/stores/store';
+
+    import data from '../data.json';
 
     const route = useRoute();
     const navbarLinks = ref();
@@ -32,10 +33,6 @@
 </script>
     
 <template>
-    <!--button @click="store.toggleDarkMode()">
-            Dark mode
-        </button-->
-    
     <header>
         <div class="container-fluid text-white text-center header">
             <div class="row justify-content-center py-2">

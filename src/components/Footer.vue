@@ -1,12 +1,12 @@
 <script setup lang="ts">
+    import FooterCol from './FooterCol.vue';
     import { ref } from 'vue';
     import { useRoute } from 'vue-router';
 
     import data from '../data.json';
 
-    import FooterCol from './FooterCol.vue';
-
     const route = useRoute();
+    
     const colTexts = ref([
         "This website was made as the final project for my frontend technologies class.",
         "",

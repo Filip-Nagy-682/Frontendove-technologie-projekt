@@ -1,9 +1,9 @@
 <script setup lang="ts">
-    import data from '../data.json';
-
-    import Paragraph from '@/components/home/Paragraph.vue';
     import MediaCarousel from '@/components/home/MediaCarousel.vue';
+    import Paragraph from '@/components/home/Paragraph.vue';
     import Reimu from '@/components/home/Reimu.vue';
+
+    import data from '../data.json';
 </script>
 
 <template>

@@ -5,7 +5,6 @@
         "Sources",
         "Information"
     ];
-
     const credits: Array<Array<string>> = [
         [
             'Covers of video games, music CDs, print works, and images of characters - from their respective pages on the <a href="https://en.touhouwiki.net/wiki/Touhou_Wiki">Touhou Wiki</a>.',
@@ -17,7 +16,7 @@
             '<a href="https://getbootstrap.com/">The Bootstrap website</a> - documentation about Bootstrap.',
             '<a href="https://www.w3schools.com/">W3Schools</a> - help with JavaScript, specifically the hamburger menu and Reimu\'s animation.'
         ]
-    ]
+    ];
 </script>
 
 <template>
@@ -27,11 +26,9 @@
             <SubpageBanner title="Sources" />
             <SourceList v-for="(heading, index) in listHeadings"
                 :heading="heading" :items="credits[index]!"/>
-            
             <hr>
         </ContentContainer>
     </MainContainer>
-
     <Footer />
 </template>
 

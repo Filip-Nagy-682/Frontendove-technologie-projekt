@@ -6,20 +6,12 @@
     const router = useRouter();
     const store = useStore();
 
-    const formName = ref();
-    const formEmail = ref();
-    const formCheck = ref();
-
     const name = ref("");
     const email = ref("");
     const check = ref(false);
 
     function validateForm()
     {
-        /*const name = formName.value.value;
-        const email = formEmail.value.value;
-        const check = formCheck.value.checked;*/
-
         console.log(name);
 
         const msg = ref("");
