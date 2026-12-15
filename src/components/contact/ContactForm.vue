@@ -1,8 +1,10 @@
 <script setup lang="ts">
     import { ref } from 'vue';
     import { useRouter } from 'vue-router';
+    import { useStore } from '@/stores/store';
 
     const router = useRouter();
+    const store = useStore();
 
     const formName = ref();
     const formEmail = ref();
@@ -49,15 +51,15 @@
         <form name="contact-form" @submit.stop.prevent="validateForm()">
             <div class="mb-3">
                 <label for="name" class="form-label">Your name:</label>
-                <input type="text" class="form-control" id="name" name="name" v-model="name" placeholder="Enter your name here">
+                <input type="text" :class='"form-control input" + store.setDarkStyle' id="name" name="name" v-model="name" placeholder="Enter your name here">
             </div>
             <div class="mb-3">
                 <label for="mail" class="form-label">Your e-mail:</label>
-                <input type="eail" class="form-control" id="mail" name="email" ref="formEmail" v-model="email" placeholder="Enter your e-mail address here">
+                <input type="eail" :class='"form-control input" + store.setDarkStyle' id="mail" name="email" ref="formEmail" v-model="email" placeholder="Enter your e-mail address here">
             </div>
             <div class="mb-3">
             <label for="note" class="form-label">Got any special instructions for me?</label>
-            <textarea class="form-control" id="note" rows="5" placeholder="Enter any and all notes here"></textarea>
+            <textarea :class='"form-control input" + store.setDarkStyle' id="note" rows="5" placeholder="Enter any and all notes here"></textarea>
         </div>
         <div class="mb-3 form-check">
             <input type="checkbox" class="form-check-input" id="check" name="check" v-model="check" ref="formCheck">
@@ -69,6 +71,18 @@
 </template>
 
 <style scoped>
+.input-dark
+{
+    border-color: #4D5154;
+    background-color: #212529;
+    color: white;
+}
+
+.input-dark::placeholder
+{
+    color: #92908D
+}
+
 .form-heading
 {
     text-align: center;
@@ -114,5 +128,12 @@ form
 {
     background-color: #480000;
     color: white;
+}
+
+h2
+{
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
 }
 </style>

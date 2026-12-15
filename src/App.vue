@@ -1,10 +1,13 @@
 <script setup lang="ts">
   import { RouterView } from 'vue-router'
   import Navbar from './components/Navbar.vue';
+  import { useStore } from './stores/store.ts';
+
+  const store = useStore();
 </script>
 
 <template>
-  <body>
+  <body :class='"body" + store.setDarkStyle'>
     <Navbar />
 
     <RouterView :key="$route.fullPath" />
@@ -22,4 +25,13 @@ body
   font-family: "THBiolinum";
 }
 
+.body
+{
+  color: black;
+}
+
+.body-dark
+{
+  color: white;
+}
 </style>

@@ -1,5 +1,8 @@
 <script setup lang="ts">
     import ContactForm from '@/components/contact/ContactForm.vue';
+    import { useStore } from '@/stores/store';
+
+    const store = useStore();
 </script>
 
 <template>
@@ -24,7 +27,7 @@
             </p>
             <!--Table-->
             <div class="container-fluid col-sm-12 col-lg-6">
-                <table class="table table-striped table-bordered">
+                <table :class='"table table-striped table-bordered table" + store.setDarkStyle'>
                     <thead>
                         <tr>
                             <th scope="col">Day</th>
@@ -105,12 +108,5 @@ table
 {
     text-align: center;
     font-size: 25px;
-}
-
-h2
-{
-    font-size: 45px;
-    font-weight: bold;
-    text-align: center;
 }
 </style>

@@ -46,6 +46,7 @@ footer
     width: 100%;
     bottom: 0%;
     margin-top: 84px;
+    color: black;
 }
 
 .copyright

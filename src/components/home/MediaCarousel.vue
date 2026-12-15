@@ -1,11 +1,15 @@
 <script setup lang="ts">
+    import { useStore } from '@/stores/store';
+    
     const props = defineProps({
         media:  { type: Object, required: true}
     })
+
+    const store = useStore();
 </script>
 
 <template>
-    <div class="card text-center my-5">
+    <div :class='"card text-center my-5 text-bg" + store.setDarkStyle'>
         <div class="card-header">
             <h2>{{ props.media.type }}</h2>
         </div>

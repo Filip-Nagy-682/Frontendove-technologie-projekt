@@ -3,9 +3,11 @@
     import { useRoute } from 'vue-router';
     import data from '../data.json';
     import { onRouteRendered } from 'vue-router/experimental';
+    import { useStore } from '@/stores/store';
 
     const route = useRoute();
     const navbarLinks = ref();
+    const store = useStore();
 
     onRouteRendered(() =>
     {
@@ -30,6 +32,10 @@
 </script>
     
 <template>
+    <!--button @click="store.toggleDarkMode()">
+            Dark mode
+        </button-->
+    
     <header>
         <div class="container-fluid text-white text-center header">
             <div class="row justify-content-center py-2">
@@ -40,10 +46,8 @@
             </div>
         </div>
 
-        <img src="/assets/img/logo.png" alt="Logo" class="header-image">
+        <img src="/assets/img/logo.png" alt="Logo" class="header-image" @click="store.toggleDarkMode()">
     </header>
-
-
 </template>
 
 <style scoped>

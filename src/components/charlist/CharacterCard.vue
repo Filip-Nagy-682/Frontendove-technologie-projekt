@@ -1,14 +1,16 @@
 <script setup lang="ts">
+    import { useStore } from '@/stores/store';
+    
     const props = defineProps({
         chara:      { type: Object, required: true },
         folderPath: { type: String, required: true}
     })
 
-    
+    const store = useStore();
 </script>
 
 <template>
-    <div class="card text-center">
+    <div :class='"card text-center text-bg" + store.setDarkStyle'>
         <div class="card-header">
             <p v-if="props.chara.title != undefined" class="charlist-title">
                 {{ props.chara.title }}
