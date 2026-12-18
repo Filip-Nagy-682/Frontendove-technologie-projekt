@@ -4,11 +4,15 @@
     import Reimu from '@/components/home/Reimu.vue';
 
     import data from '../data.json';
+
+    const bannerStyle = {
+        backgroundImage: `url("${import.meta.env.BASE_URL}assets/img/home/banner.png")`,
+    };
 </script>
 
 <template>
     <MainContainer>
-        <div class="container-fluid home-banner">
+        <div class="container-fluid home-banner" :style="bannerStyle">
             <h1>Touhou Project</h1>
         </div>
         <ContentContainer>
@@ -45,7 +49,6 @@ hr
     align-content: center;
     width: 100%;
     height: 250px;
-    background-image: url("../assets/img/home/banner.png");
     background-attachment:scroll;
     background-size: 100%;
 }
