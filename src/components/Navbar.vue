@@ -9,6 +9,7 @@
     const route = useRoute();
     const navbarLinks = ref();
     const store = useStore();
+    const assetBase = import.meta.env.BASE_URL;
 
     onRouteRendered(() =>
     {
@@ -43,7 +44,7 @@
             </div>
         </div>
 
-        <img src="/assets/img/logo.png" alt="Logo" class="header-image" @click="store.toggleDarkMode()">
+        <img :src="`${assetBase}assets/img/logo.png`" alt="Logo" class="header-image" @click="store.toggleDarkMode()">
     </header>
 </template>
 

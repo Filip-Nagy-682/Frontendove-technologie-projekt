@@ -8,6 +8,7 @@
     })
 
     const store = useStore();
+    const assetBase = import.meta.env.BASE_URL;
 </script>
 
 <template>
@@ -20,7 +21,7 @@
         <div :id="props.media.id" class="accordion-collapse collapse">
             <div class="accordion-body">
                 <CharacterCard v-for="chara in props.media.chars"
-                    :chara="chara" :folderPath="'assets/img/chara/' + props.categoryID + '/' + props.media.id" />
+                    :chara="chara" :folderPath="`${assetBase}assets/img/chara/${props.categoryID}/${props.media.id}`" />
             </div>
         </div>
     </div>

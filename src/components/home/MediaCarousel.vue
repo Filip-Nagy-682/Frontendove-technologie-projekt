@@ -6,6 +6,7 @@
     })
 
     const store = useStore();
+    const assetBase = import.meta.env.BASE_URL;
 </script>
 
 <template>
@@ -19,7 +20,7 @@
                     class="carousel-item" :class="index === 0 ? 'active' : ''">
                     <h4 v-if="props.media.ordered">{{ item.order }}</h4>
                     <h3>{{ item.name }}</h3>
-                    <img :src='"assets/img/home/" + props.media.type + "/" + item.img + ".jpg"' alt="" class="home-carousel-image">
+                    <img :src="`${assetBase}assets/img/home/${props.media.type}/${item.img}.jpg`" alt="" class="home-carousel-image">
                 </div>
             </div>
             <button class="carousel-control-prev" type="button" :data-bs-target = '"#" + props.media.id' data-bs-slide="prev">

@@ -5,6 +5,8 @@
         paragraph:  { type: Object, required: true}
     })
 
+    const assetBase = import.meta.env.BASE_URL;
+
     const rowAttrs = ref({});
     const paragraphAttrs = ref({
         class: "col-xl-" + props.paragraph.paragraphCols
@@ -28,14 +30,14 @@
     <div class="row" :="rowAttrs">
         <div class="col-lg-12" :="imgAttrs"
             v-if="props.paragraph.reverse">
-            <img :src="'assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
+            <img :src="`${assetBase}assets/img/home/${props.paragraph.img}.png`" alt="" class="home-paragraph-image">
         </div>
         <div class="col-lg-12" :="paragraphAttrs">
             <span v-html="props.paragraph.text" class="home-paragraph-text"></span>
         </div>
         <div class="col-lg-12" :="imgAttrs"
             v-if="!props.paragraph.reverse">
-            <img :src="'assets/img/home/' + paragraph.img + '.png'" alt="" class="home-paragraph-image">
+            <img :src="`${assetBase}assets/img/home/${props.paragraph.img}.png`" alt="" class="home-paragraph-image">
         </div>
     </div>
     <hr>
